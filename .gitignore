@@ -1,0 +1,51 @@
+# Local environment and Spring overrides
+.env
+.env.*
+!.env.example
+.envrc
+application-local.*
+application-secrets.*
+application-private.*
+secrets/
+credentials/
+credentials.json
+credentials.yml
+credentials.yaml
+credentials.properties
+service-account*.json
+serviceAccountKey*.json
+.aws/
+.azure/
+.gcloud/
+.kube/
+.ssh/
+.netrc
+.git-credentials
+.npmrc
+.pypirc
+
+# Private keys and keystores
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.kdbx
+id_rsa
+id_ed25519
+
+# Build output and dependencies
+target/
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# IDE and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
